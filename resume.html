@@ -7,7 +7,7 @@
   <style>
     @page {
       size: letter;
-      margin: 0.42in 0.54in;
+      margin: 0.35in 0.44in;
     }
 
     * {
@@ -20,13 +20,19 @@
       background: #ffffff;
       color: #000000;
       font-family: "Times New Roman", Times, Georgia, serif;
-      font-size: 9.6pt;
-      line-height: 1.28;
+      font-size: 9.15pt;
+      line-height: 1.21;
       -webkit-font-smoothing: antialiased;
     }
 
+    sub {
+      line-height: 0;
+      font-size: 72%;
+      vertical-align: sub;
+    }
+
     .page {
-      max-width: 7.42in;
+      max-width: 7.62in;
       margin: 0 auto;
     }
 
@@ -38,44 +44,44 @@
     /* Header */
     .header {
       text-align: center;
-      margin-bottom: 8pt;
+      margin-bottom: 5.5pt;
     }
 
     .name {
-      font-size: 17.5pt;
+      font-size: 16.5pt;
       font-weight: bold;
       letter-spacing: 0.04em;
       text-transform: uppercase;
-      margin-bottom: 2pt;
+      margin-bottom: 1.5pt;
     }
 
     .contact {
-      font-size: 9.4pt;
+      font-size: 9pt;
       color: #111111;
     }
 
     .contact span.sep {
-      margin: 0 6pt;
+      margin: 0 5.5pt;
     }
 
     /* Section */
     .section {
-      margin-top: 7.5pt;
+      margin-top: 5.5pt;
     }
 
     .section-title {
-      font-size: 10pt;
+      font-size: 9.5pt;
       font-weight: bold;
       text-transform: uppercase;
       letter-spacing: 0.03em;
       border-bottom: 0.75pt solid #000000;
       padding-bottom: 1pt;
-      margin-bottom: 4pt;
+      margin-bottom: 3pt;
     }
 
     /* Entries */
     .entry {
-      margin-bottom: 5pt;
+      margin-bottom: 3.8pt;
     }
 
     .entry:last-child {
@@ -90,44 +96,44 @@
 
     .org {
       font-weight: bold;
-      font-size: 9.7pt;
+      font-size: 9.25pt;
     }
 
     .loc {
-      font-size: 9.6pt;
+      font-size: 9.05pt;
     }
 
     .role-row {
       display: flex;
       justify-content: space-between;
       align-items: baseline;
-      margin-top: 0.5pt;
-      margin-bottom: 1.5pt;
+      margin-top: 0.3pt;
+      margin-bottom: 1pt;
     }
 
     .role {
       font-style: italic;
-      font-size: 9.6pt;
+      font-size: 9.05pt;
     }
 
     .date {
       font-style: italic;
-      font-size: 9.6pt;
+      font-size: 9.05pt;
     }
 
     .sub-role {
-      margin-top: 2.5pt;
+      margin-top: 1.8pt;
     }
 
     ul.bullets {
       list-style-type: disc;
-      margin-left: 15pt;
+      margin-left: 14pt;
     }
 
     ul.bullets li {
-      margin-bottom: 1.2pt;
-      font-size: 9.4pt;
-      line-height: 1.26;
+      margin-bottom: 0.9pt;
+      font-size: 8.9pt;
+      line-height: 1.2;
     }
 
     ul.bullets li:last-child {
@@ -135,9 +141,9 @@
     }
 
     .skills-list p {
-      font-size: 9.4pt;
-      line-height: 1.3;
-      margin-bottom: 1.5pt;
+      font-size: 8.85pt;
+      line-height: 1.22;
+      margin-bottom: 1.2pt;
     }
 
     .skills-list strong {
@@ -146,7 +152,7 @@
 
     /* Web-only download bar */
     .web-bar {
-      max-width: 7.42in;
+      max-width: 7.62in;
       margin: 14px auto 18px;
       padding: 8px 12px;
       background: #f5f5f5;
@@ -250,10 +256,10 @@
           <span class="date">Jan 2026 – Present</span>
         </div>
         <ul class="bullets">
-          <li>Built a 7-stage closed-loop Physical AI pipeline (Deploy, Teleop &amp; Takeover, Collect, Clean, Calibrate, Train, Re-deploy).</li>
-          <li>Engineered a 15 Hz dual-RealSense 3D ESDF world-state engine (4.8 ms latency, occlusion tracking, and 15 cm safety gate).</li>
-          <li>Trained a &pi;<sub>0.5</sub> picking policy (632 demos, 93% success) and a glass-wiping Diffusion Policy (300 demos) with a Touch haptic stylus.</li>
-          <li>Used compliant takeover to train 50 Hz residual models alongside zero-manual-label edge vision (0.46 ms TRT) and 90 Hz VR HUD.</li>
+          <li>Built a 7-stage closed-loop Physical AI &amp; full-stack remote teleoperation platform (Deploy, Teleop &amp; Takeover, Collect, Clean, Calibrate, Train, Redeploy) with whole-body motion capture and a 90 Hz VR HUD.</li>
+          <li>Designed robotics hardware—wheeled mobile base, teleoperation leader arms, and compact on-robot sensor mounts—paired with kinematic/vision calibration and whole-body control (WBC) fine-tuning.</li>
+          <li>Engineered real-time depth perception algorithms and a 15 Hz dual-RealSense 3D ESDF world-state engine (4.8 ms latency, occlusion tracking, 15 cm safety gate), plus zero-manual-label edge vision (0.46 ms TRT).</li>
+          <li>Developed force-feedback algorithms and compliant takeover via a Touch haptic stylus to train 50 Hz residual models, a &pi;<sub>0.5</sub> picking policy (632 demos, 93% success), and a glass-wiping Diffusion Policy (300 demos).</li>
         </ul>
       </div>
 
@@ -268,10 +274,10 @@
           <span class="date">Jul 2024 – Dec 2025</span>
         </div>
         <ul class="bullets">
-          <li>Pivoted from an AI ERP concept to a modular B2B AI integration &amp; workflow platform, reaching ~$250K in 2025 revenue.</li>
-          <li>Built closed-loop backend infrastructure to ingest client data, run AI extraction, and push structured outputs into legacy systems.</li>
-          <li>Parsed unstructured English emails and bilingual freight/customs PDFs into structured tables and automated validation reports.</li>
-          <li>Worked on-site at factories ($200K 7-module operations platform) and logistics offices to write PRDs and deploy automated workflows.</li>
+          <li>Pivoted from AI ERP to a modular B2B AI workflow platform (~$250K 2025 revenue, incl. a $200K 7-module factory platform).</li>
+          <li>Led full-stack FDE for factory AI upgrades—designing machine-level PCB/sensor integrations and plant network architecture to track operating frequency, production cycle time (takt time), and per-minute throughput.</li>
+          <li>Built shop-floor operator tools and automated backend reporting systems, plus closed-loop backend infrastructure ingesting legacy data and pushing structured AI outputs back into client systems.</li>
+          <li>Deployed LLM pipelines parsing unstructured English emails and bilingual freight/customs PDFs into structured tables and reports.</li>
         </ul>
       </div>
 
@@ -283,11 +289,11 @@
         </div>
 
         <div class="role-row">
-          <span class="role">Head of Oversea Market</span>
+          <span class="role">Head of Overseas Market</span>
           <span class="date">May 2024 – Jul 2024</span>
         </div>
         <ul class="bullets">
-          <li>Planned and executed overseas market-entry and cross-border supply chain expansion efforts, starting with the U.S. market.</li>
+          <li>Planned and executed U.S. market-entry and cross-border supply chain expansion strategy.</li>
         </ul>
 
         <div class="role-row sub-role">
@@ -295,8 +301,8 @@
           <span class="date">Jun 2022 – May 2024</span>
         </div>
         <ul class="bullets">
-          <li>Led Northern China expansion, building a logistics and warehouse network for 20,000+ customers ($20M regional revenue).</li>
-          <li>Partnered with the CEO and COO to optimize fulfillment efficiency, reduce operational costs, and align supplier-customer operations.</li>
+          <li>Led Northern China expansion, scaling a logistics/warehouse network for 20,000+ clients ($20M regional revenue) and partnering with the CEO/COO to cut fulfillment costs.</li>
+          <li>Contributed to autonomous delivery and agricultural pesticide-spraying drone systems across hardware design, algorithms, and computer vision.</li>
         </ul>
 
         <div class="role-row sub-role">
@@ -304,7 +310,23 @@
           <span class="date">Aug 2021 – Jun 2022</span>
         </div>
         <ul class="bullets">
-          <li>Jointly proposed and launched the smart procurement and demand management SaaS platform with the CTO for foodservice merchants.</li>
+          <li>Co-launched internal supply-chain SaaS with the CTO—smart procurement, outbound warehouse dispatch, and a 3,000-vehicle fleet &amp; driver delivery system serving 300,000+ retail stores.</li>
+        </ul>
+      </div>
+
+      <!-- Chain Restaurant Operations Platform -->
+      <div class="entry">
+        <div class="row">
+          <span class="org">Multi-Store Restaurant Operations Platform</span>
+          <span class="loc">United States</span>
+        </div>
+        <div class="role-row">
+          <span class="role">Co-Founder</span>
+          <span class="date">2019 – 2021</span>
+        </div>
+        <ul class="bullets">
+          <li>Co-founded and built a chain restaurant operations system covering core logistics, payroll, and multi-store management.</li>
+          <li>Deployed across 8 chain restaurant locations, supporting $9M in annual revenue across store operations and supply distribution.</li>
         </ul>
       </div>
 
@@ -361,9 +383,9 @@
     <section class="section">
       <div class="section-title">Skills &amp; Additional Information</div>
       <div class="skills-list">
-        <p><strong>Robotics &amp; AI:</strong> &pi;<sub>0.5</sub> / VLA Post-Training, LeRobot, 250 Hz Compliant Control, PyTorch, TensorRT, Stereo Vision, OpenXR, LLM Agents</p>
-        <p><strong>Product &amp; Operations:</strong> B2B SaaS, ERP / BOM / MES Architecture, Logistics &amp; Cold-Chain Operations, Demand Forecasting</p>
-        <p><strong>Technical &amp; Languages:</strong> Python, TypeScript, React / React Native, SQL, Stripe, QuickBooks &nbsp;|&nbsp; English (Fluent), Mandarin (Native)</p>
+        <p><strong>Robotics &amp; Hardware:</strong> &pi;<sub>0.5</sub> / VLA Post-Training, LeRobot, Whole-Body Control &amp; Mocap, Teleop &amp; Force-Feedback, Depth/Stereo Vision, Vision/Kinematic Calibration, Drone Vision &amp; Control, Chassis &amp; Leader Arm Design, PCB/Sensor Integration, PyTorch, TensorRT, OpenXR</p>
+        <p><strong>Product &amp; Operations:</strong> B2B SaaS, Fleet &amp; Dispatch Systems, Factory IoT / FDE, ERP / BOM / MES, Cold-Chain Logistics, Store Ops &amp; Payroll</p>
+        <p><strong>Technical &amp; Languages:</strong> Python, TypeScript, React/React Native, SQL, Networking, Stripe, QuickBooks | English (Fluent), Mandarin (Native)</p>
       </div>
     </section>
   </div>
